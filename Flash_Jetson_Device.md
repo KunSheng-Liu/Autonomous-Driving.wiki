@@ -38,7 +38,7 @@
     
     ![Flashing](Flash_Jetson_Device/Flashing.png)
     
-    ![Finish_Flash.png](Flash_Jetson_Device/Finish_Flash.png)
+    ![Config_IP.png](Flash_Jetson_Device/Config_IP.png)
     
 7. Log in the device through the above password, and set up ethernet
     
@@ -50,7 +50,7 @@
     
 8. Back to SDK Manager on PC, enter the IP then keep waiting for installation
     
-    ![Choose_IP.png](Flash_Jetson_Device/Choose_IP.png)
+    ![Apply_IP.png](Flash_Jetson_Device/Apply_IP.png)
     
     ![Link_up.png](Flash_Jetson_Device/Link_up.png)
     
@@ -58,7 +58,7 @@
     
 9. Finish 
     
-    ![Flashing](Flash_Jetson_Device/Flashing.png)
+    ![Finish_Flash](Flash_Jetson_Device/Finish_Flash.png)
     
 
 ## Jetson Status
